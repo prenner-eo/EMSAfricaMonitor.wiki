@@ -14,8 +14,10 @@
 
 ### How to use the EMSAfrica Monitor?
 * Click on the map to define your Point of Interest.
-* Set the years you are interested in. (The earliest year possible is 2019)
-* Choose an index from the list:
+* Set the years you are interested in.
+![#E7FFD6](https://via.placeholder.com/15/E7FFD6/E7FFD6.png) `Set Years`
+(The earliest year possible is 2019)
+* Choose an index from the list: ![#CCF2B3](https://via.placeholder.com/15/CCF2B3/CCF2B3.png) `Choose Index`
   * RGB
   * NDVI
   * NBR
@@ -23,4 +25,5 @@
   * MSAVI
   * BSI
   * Agriculture
+* You can also view EMSAfrica Products or External Data. ![#9FD17D](https://via.placeholder.com/15/9FD17D/9FD17D.png) `Data View`
 
