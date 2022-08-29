@@ -31,3 +31,5 @@ The EMSAfricaMonitor aims to provide easy-to-understand information on a point o
 | Agriculture | SWIR-NIR-Blue | The agriculture band combination uses SWIR-1 (B11), near-infrared (B8), and blue (B2). It’s mostly used to monitor the health of crops because of how it uses short-wave and near-infrared. Both these bands are particularly good at highlighting dense vegetation that appears as dark green. Source: [GISGeography](https://gisgeography.com/sentinel-2-bands-combinations/)|
 
 * You can also view EMSAfrica Products or External Data. ![#9FD17D](https://via.placeholder.com/15/9FD17D/9FD17D.png) `Data View`
+
+![Screenshot 2022-08-29 174811](https://user-images.githubusercontent.com/50298512/187245770-63638714-7f5f-477f-8301-c79c92160be0.png)
