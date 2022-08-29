@@ -13,7 +13,7 @@
     (Digital Surface Model (1m) & Digital Terrain Model (1m))
 
 ### How to use the EMSAfrica Monitor?
-* Click on the map to define your Point of Interest. ![#FFFF00](https://via.placeholder.com/15/FFFF00/FFFF00.png) `Point Map`
+* Click on the map to define your Point of Interest. ![#FFFF00](https://via.placeholder.com/15/FFFF00/FFFF00.png) `Add Point (Map)`
 * Set the years you are interested in.
 ![#E7FFD6](https://via.placeholder.com/15/E7FFD6/E7FFD6.png) `Set Years`
 (The earliest year possible is 2019)
