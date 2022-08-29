@@ -1,7 +1,7 @@
 # Welcome to the EMSAfricaMonitor
 The EMSAfricaMonitor aims to provide easy-to-understand information on a point of interest for decision-making.
 ### What do you get using the EMSAfrica Monitor?
-* Useful per month information on multiple indices and :
+* Useful per month information:
   * Plant Health
   * Agriculture
   * Moisture 
@@ -19,12 +19,15 @@ The EMSAfricaMonitor aims to provide easy-to-understand information on a point o
 ![#E7FFD6](https://via.placeholder.com/15/E7FFD6/E7FFD6.png) `Set Years`
 (The earliest year possible is 2019)
 * Choose an index from the list: ![#CCF2B3](https://via.placeholder.com/15/CCF2B3/CCF2B3.png) `Choose Index`
-  * RGB
-  * NDVI
-  * NBR
-  * NDMI
-  * MSAVI
-  * BSI
-  * Agriculture
-* You can also view EMSAfrica Products or External Data. ![#9FD17D](https://via.placeholder.com/15/9FD17D/9FD17D.png) `Data View`
 
+| Information   | Scientific Index | Explanation                                               |
+|:-------------:|:----------------:| --------------------------------------------------------- |
+| Visible Light | Red-Green-Blue |  |
+| Plant Health | NDVI | |
+| Name | NBR | | 
+| Name | NDMI | | 
+| Name | MSAVI | |
+| Name | BSI | | 
+| Agriculture | SWIR-NIR-Blue | The agriculture band combination uses SWIR-1 (B11), near-infrared (B8), and blue (B2). It’s mostly used to monitor the health of crops because of how it uses short-wave and near-infrared. Both these bands are particularly good at highlighting dense vegetation that appears as dark green. Source: [GISGeography](https://gisgeography.com/sentinel-2-bands-combinations/)|
+
+* You can also view EMSAfrica Products or External Data. ![#9FD17D](https://via.placeholder.com/15/9FD17D/9FD17D.png) `Data View`
