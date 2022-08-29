@@ -1,5 +1,5 @@
 # Welcome to the EMSAfricaMonitor
-The EMSAfricaMonitor aims to provide easy-to-understand information on a point of interest. Providing easy support tools for decision-making.
+The EMSAfricaMonitor aims to provide easy-to-understand information on a point of interest for decision-making.
 ### What do you get using the EMSAfrica Monitor?
 * Useful per month information on multiple indices and :
   * Plant Health
