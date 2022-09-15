@@ -29,7 +29,6 @@ The EMSAfricaMonitor aims to provide easy-to-understand information on a point o
 Source: [USGS](https://www.usgs.gov/landsat-missions/landsat-normalized-burn-ratio) | 
 | Vegetation Moisture | Normalized Difference Moisture Index (NDMI) | The NDMI is sensitive to moisture levels in vegetation. It is used to monitor droughts as well as monitor fuel levels in fire-prone areas. It uses NIR and SWIR bands to create a ratio designed to mitigate illumination and atmospheric effects. | 
 | Bare Soil Adjusted Vegetation | Modified Soil-Adjusted Vegetation Index (MSAVI) | The MSAVI is an index designed to provide accurate data due to low vegetation or a lack of chlorophyll in the plants.
-
 It reduces the effect of the soil on the calculation of vegetation density in the field. 
 Source: [EOS Data Analytics](https://eos.com/industries/agriculture/msavi/) |
 | Bare Soil | Bare soil index  (BSI) | The BSI shows all vegetation in green and barren ground in red colors. Water appears black. This index helps to discriminate the status of crops (growing, not yet growing), detect recent deforestation and monitor droughts. It can also be used to detect landslides or determine the extent of erosion in non-vegetated areas. 
