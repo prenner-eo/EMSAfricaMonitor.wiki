@@ -30,6 +30,7 @@ The EMSAfricaMonitor aims to provide easy-to-understand information on a point o
 | Bare Soil Adjusted Vegetation | Modified Soil-Adjusted Vegetation Index (MSAVI) | The MSAVI is an index designed to provide accurate data due to low vegetation or a lack of chlorophyll in the plants. It reduces the effect of the soil on the calculation of vegetation density in the field. | [EOS Data Analytics](https://eos.com/industries/agriculture/msavi/) |
 | Bare Soil | Bare soil index  (BSI) | The BSI shows all vegetation in green and barren ground in red colors. Water appears black. This index helps to discriminate the status of crops (growing, not yet growing), detect recent deforestation and monitor droughts. It can also be used to detect landslides or determine the extent of erosion in non-vegetated areas. | [Sentinel-Hub by Sinergise](https://custom-scripts.sentinel-hub.com/custom-scripts/sentinel-2/barren_soil/) | 
 
+NDVI=(NIR-Red)/(NIR+Red)
 
 * You can also view EMSAfrica Products or External Data. ![#9FD17D](https://via.placeholder.com/15/9FD17D/9FD17D.png) `Data View`
 
