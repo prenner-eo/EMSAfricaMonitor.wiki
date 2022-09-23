@@ -1,5 +1,5 @@
 # Welcome to the EMSAfricaMonitor
-The EMSAfricaMonitor aims to provide easy-to-understand information on a point of interest for decision-making.
+The EMSAfricaMonitor aims to provide easy-to-understand information for decision-making ranging from academic to governmental levels. This open-source tool offers you the possibility to analyze time series metrics derived from multi-temporal Sentinel data. You can calculate indices, investigate monthly composites, import additional data sets and learn about new remote sensing products that are relevant to your area of interest.
 ### What do you get using the EMSAfrica Monitor?
 * Useful per month information:
   * Plant Health
