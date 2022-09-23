@@ -15,7 +15,6 @@ The **EMSAfricaMonitor** aims to provide easy-to-understand information for **de
   * [Ecoregions 2017 (RESOLVE)](https://www.resolve.ngo/blog/Announcing-the-Release-of-Ecoregion-Snapshots.htm)
   * [World Settlement Footprint 2015 - 10m](https://www.dlr.de/blogs/en/all-blog-posts/world-settlement-footprint-where-do-humans-live.aspx)
 
-
 ### How to use the EMSAfrica Monitor?
 * Click on the map to define your point of interest. ![#FFFF00](https://via.placeholder.com/15/FFFF00/FFFF00.png) `Add Point (Map)`
 * Define the years you are interested in. Please note that data from 2019 onwards is available for South Africa!
@@ -35,7 +34,7 @@ The **EMSAfricaMonitor** aims to provide easy-to-understand information for **de
 | Bare Soil | Bare soil index  (BSI) | The BSI shows all vegetation in green and barren ground in red colors. Water appears black. This index helps to discriminate the status of crops (growing, not yet growing), detect recent deforestation and monitor droughts. It can also be used to detect landslides or determine the extent of erosion in non-vegetated areas. ![Equation](https://latex.codecogs.com/png.image?\inline&space;\huge&space;\dpi{300}\bg{white}BSI=\frac{(Red&plus;SWIR1)-(NIR&plus;Blue)}{(Red&plus;SWIR1)&plus;(NIR&plus;Blue)}) | [Sentinel-Hub by Sinergise](https://custom-scripts.sentinel-hub.com/custom-scripts/sentinel-2/barren_soil/) | 
 
 
-
+<br>
 ![Screenshot 2022-08-29 174811](https://user-images.githubusercontent.com/50298512/187245770-63638714-7f5f-477f-8301-c79c92160be0.png)
 ***
 **This work was funded by the [German Federal Ministry of Education and Research](https://www.bmbf.de/bmbf/en/home/home_node.html) (BMBF), the framework programme [SPACES II](https://www.fona.de/en/measures/international-cooperation/spaces_ii.php) (Science Partnerships for the Assessment of Complex Earth SystemProcesses in Southern Africa) and the [EMSAfrica project](https://www.emsafrica.org) (grant number 01LL1801E).**
