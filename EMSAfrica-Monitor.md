@@ -1,17 +1,17 @@
 # Welcome to the EMSAfricaMonitor
-The EMSAfricaMonitor aims to provide easy-to-understand information for decision-making ranging from academic to governmental levels. This open-source tool offers you the possibility to analyze time series metrics derived from multi-temporal Sentinel data. You can calculate indices, investigate monthly composites, import additional data sets and learn about new remote sensing products that are relevant to your area of interest.
+The **EMSAfricaMonitor** aims to provide easy-to-understand information for **decision-making** ranging from **academic to governmental** levels. This **open-source** tool offers you the possibility to analyze time series metrics derived from multi-temporal Sentinel data. You can calculate indices, investigate monthly composites, import additional data sets and learn about new remote sensing products that are relevant to your area of interest.
 ### What do you get using the EMSAfrica Monitor?
-* Useful per month information:
+* Useful indices to display different environmental characteristics:
   * Plant Health
   * Agriculture
   * Moisture 
   * Bare Soil
   * Burned Areas
-* A downloadable chart over time.
-* Additional Products to view:
-  * [Landcover 2020 (ESA World Cover (10m))](https://worldcover2020.esa.int/)
-  * [Digital Mapping Camera Products of the Kruger National Park](https://koedoe.co.za/index.php/koedoe/article/view/1679/2919) <br>
-    (Digital Surface Model (1m) & Digital Terrain Model (1m))
+* A downloadable plot displaying multi-temporal spectra.
+* Additional products to view:
+  * [Landcover 2020 (ESA World Cover) - 10m](https://worldcover2020.esa.int/)
+  * [Digital Mapping Camera (DMC) products of the Kruger National Park, South Africa - 1m](https://koedoe.co.za/index.php/koedoe/article/view/1679/2919) <br>
+    (Digital Surface Model & Digital Terrain Model)
 
 ### How to use the EMSAfrica Monitor?
 * Click on the map to define your Point of Interest. ![#FFFF00](https://via.placeholder.com/15/FFFF00/FFFF00.png) `Add Point (Map)`
