@@ -19,7 +19,9 @@ The EMSAfricaMonitor aims to provide easy-to-understand information on a point o
 ![#E7FFD6](https://via.placeholder.com/15/E7FFD6/E7FFD6.png) `Set Years`
 (The earliest year possible is 2019)
 * Choose an index from the list: ![#CCF2B3](https://via.placeholder.com/15/CCF2B3/CCF2B3.png) `Choose Index`
+* You can also view EMSAfrica Products or External Data. ![#9FD17D](https://via.placeholder.com/15/9FD17D/9FD17D.png) `Data View`
 
+### Indices and Composite
 | Information   | Scientific Index | Explanation                                               | Source |
 |:-------------:|:----------------:| --------------------------------------------------------- | ------ |
 | Visible Light | Red-Green-Blue | The true color or ‘RGB’ composite uses visible light bands red, green and blue in a combination, resulting in a naturally colored image. This composite represents a good representation of the Earth as humans would see it naturally. | | |
@@ -31,6 +33,5 @@ The EMSAfricaMonitor aims to provide easy-to-understand information on a point o
 | Bare Soil | Bare soil index  (BSI) | The BSI shows all vegetation in green and barren ground in red colors. Water appears black. This index helps to discriminate the status of crops (growing, not yet growing), detect recent deforestation and monitor droughts. It can also be used to detect landslides or determine the extent of erosion in non-vegetated areas. ![Equation](https://latex.codecogs.com/png.image?\inline&space;\huge&space;\dpi{300}\bg{white}BSI=\frac{(Red&plus;SWIR1)-(NIR&plus;Blue)}{(Red&plus;SWIR1)&plus;(NIR&plus;Blue)}) | [Sentinel-Hub by Sinergise](https://custom-scripts.sentinel-hub.com/custom-scripts/sentinel-2/barren_soil/) | 
 
 
-* You can also view EMSAfrica Products or External Data. ![#9FD17D](https://via.placeholder.com/15/9FD17D/9FD17D.png) `Data View`
 
 ![Screenshot 2022-08-29 174811](https://user-images.githubusercontent.com/50298512/187245770-63638714-7f5f-477f-8301-c79c92160be0.png)
