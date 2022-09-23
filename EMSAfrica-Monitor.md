@@ -12,6 +12,9 @@ The **EMSAfricaMonitor** aims to provide easy-to-understand information for **de
   * [Landcover 2020 (ESA World Cover) - 10m](https://worldcover2020.esa.int/)
   * [Digital Mapping Camera (DMC) products of the Kruger National Park, South Africa - 1m](https://koedoe.co.za/index.php/koedoe/article/view/1679/2919) <br>
     (Digital Surface Model & Digital Terrain Model)
+  * [Ecoregions 2017 (RESOLVE)](https://www.resolve.ngo/blog/Announcing-the-Release-of-Ecoregion-Snapshots.htm)
+  * [Tree Cover 2020 - 250m](https://developers.google.com/earth-engine/datasets/catalog/MODIS_006_MOD44B)
+
 
 ### How to use the EMSAfrica Monitor?
 * Click on the map to define your Point of Interest. ![#FFFF00](https://via.placeholder.com/15/FFFF00/FFFF00.png) `Add Point (Map)`
