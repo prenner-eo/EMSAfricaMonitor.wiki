@@ -1,1 +1,0 @@
-# This work was funded by the German Federal Ministry of Education and Research (BMBF), the framework programme SPACES II (Science Partnerships for the Assessment of Complex Earth SystemProcesses in Southern Africa) and the EMSAfrica project (grant number 01LL1801E).
