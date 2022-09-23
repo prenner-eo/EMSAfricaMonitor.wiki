@@ -35,3 +35,5 @@ The EMSAfricaMonitor aims to provide easy-to-understand information for decision
 
 
 ![Screenshot 2022-08-29 174811](https://user-images.githubusercontent.com/50298512/187245770-63638714-7f5f-477f-8301-c79c92160be0.png)
+_________________________________________________________________________________________________________________________________________________________
+This work was funded by the German Federal Ministry of Education and Research (BMBF), the framework programme SPACES II (Science Partnerships for the Assessment of Complex Earth SystemProcesses in Southern Africa) and the EMSAfrica project (grant number 01LL1801E).
