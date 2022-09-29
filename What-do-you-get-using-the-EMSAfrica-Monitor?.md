@@ -1,4 +1,4 @@
-* Useful indices to display different environmental characteristics over time:
+#### Useful indices to display different environmental characteristics over time:
   * Visible Light
   * Agriculture
   * Plant Health
@@ -6,8 +6,8 @@
   * Vegetation Moisture
   * Bare Soil Adjusted Vegetation
   * Bare Soil
-* A downloadable plot displaying multi-temporal spectra.
-* Additional products to view:
+#### A downloadable plot displaying multi-temporal spectra.
+#### Additional products to view:
   * [Digital Mapping Camera (DMC) DSM & DTM, Kruger National Park, South Africa - 1m](https://koedoe.co.za/index.php/koedoe/article/view/1679/2919)
   * [Landcover 2020 (ESA World Cover) - 10m](https://worldcover2020.esa.int/)
   * [Tree Cover 2020 - 250m](https://modis.gsfc.nasa.gov/data/dataprod/mod44.php)
