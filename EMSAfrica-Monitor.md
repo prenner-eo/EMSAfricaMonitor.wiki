@@ -1,31 +1,4 @@
-# Welcome to the EMSAfricaMonitor
-The **EMSAfricaMonitor** aims to provide easy-to-understand information for **decision-making** ranging from **academic to governmental** levels. This **open-source** tool offers you the possibility to analyze time series metrics derived from multi-temporal Sentinel data. You can calculate indices, investigate monthly composites, import additional data sets and learn about new remote sensing products that are relevant to your area of interest.
-***
-### What do you get using the EMSAfrica Monitor?
-* Useful indices to display different environmental characteristics over time:
-  * Visible Light
-  * Agriculture
-  * Plant Health
-  * Burned Areas
-  * Vegetation Moisture
-  * Bare Soil Adjusted Vegetation
-  * Bare Soil
-* A downloadable plot displaying multi-temporal spectra.
-* Additional products to view:
-  * [Digital Mapping Camera (DMC) DSM & DTM, Kruger National Park, South Africa - 1m](https://koedoe.co.za/index.php/koedoe/article/view/1679/2919)
-  * [Landcover 2020 (ESA World Cover) - 10m](https://worldcover2020.esa.int/)
-  * [Tree Cover 2020 - 250m](https://modis.gsfc.nasa.gov/data/dataprod/mod44.php)
-  * [Ecoregions 2017 (RESOLVE)](https://www.resolve.ngo/blog/Announcing-the-Release-of-Ecoregion-Snapshots.htm)
-  * [World Settlement Footprint 2015 - 10m](https://www.dlr.de/blogs/en/all-blog-posts/world-settlement-footprint-where-do-humans-live.aspx)
-  * [SRTM Digital Elevation Model 2000 (NASA) - 30m](https://cmr.earthdata.nasa.gov/search/concepts/C1000000240-LPDAAC_ECS.html)
-***
-### How to use the EMSAfrica Monitor?
-* Click on the map to define your point of interest. ![#FFFF00](https://via.placeholder.com/15/FFFF00/FFFF00.png) `Add Point (Map)`
-* Define the years you are interested in. Please note that data from 2019 onwards is available for South Africa!
-![#E7FFD6](https://via.placeholder.com/15/E7FFD6/E7FFD6.png) `Select duration of interest`
-* Choose an index from the list: ![#CCF2B3](https://via.placeholder.com/15/CCF2B3/CCF2B3.png) `Choose an index from the list`
-* You can also view EMSAfrica products and external datasets. ![#9FD17D](https://via.placeholder.com/15/9FD17D/9FD17D.png) `Data View`
-***
+
 ### Indices and Composite
 | Information   | Scientific Index | Explanation                                               | Source |
 |:-------------:|:----------------:| --------------------------------------------------------- | ------ |
