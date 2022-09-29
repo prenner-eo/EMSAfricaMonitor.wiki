@@ -14,6 +14,7 @@ The **EMSAfricaMonitor** aims to provide easy-to-understand information for **de
   * [Tree Cover 2020 - 250m](https://modis.gsfc.nasa.gov/data/dataprod/mod44.php)
   * [Ecoregions 2017 (RESOLVE)](https://www.resolve.ngo/blog/Announcing-the-Release-of-Ecoregion-Snapshots.htm)
   * [World Settlement Footprint 2015 - 10m](https://www.dlr.de/blogs/en/all-blog-posts/world-settlement-footprint-where-do-humans-live.aspx)
+  * [SRTM Digital Elevation Model 2000 (NASA) - 30m](https://cmr.earthdata.nasa.gov/search/concepts/C1000000240-LPDAAC_ECS.html)
 
 ### How to use the EMSAfrica Monitor?
 * Click on the map to define your point of interest. ![#FFFF00](https://via.placeholder.com/15/FFFF00/FFFF00.png) `Add Point (Map)`
